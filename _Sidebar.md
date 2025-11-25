@@ -1,6 +1,6 @@
 <div align="center">
 
-[![AppClust](https://www.appclust.com/logo.svg)](https://www.appclust.com)
+<a href="https://www.appclust.com"><img src="https://www.appclust.com/logo.svg" alt="AppClust" width="60"></a>
 
 **[AppClust](https://www.appclust.com)**  
 *Business App Platform*
