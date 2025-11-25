@@ -1,6 +1,6 @@
 
-### [**AppClust**](https://www.appclust.com)
-*Business App Platform*
+# [**AppClust**](https://www.appclust.com)
+*Business App Development Studio*
 ---
 
 **[[Home|🏠 Home]]**
