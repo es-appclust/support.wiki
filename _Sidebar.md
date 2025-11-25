@@ -1,9 +1,6 @@
-<div align="center">
+
 ### [**AppClust**](https://www.appclust.com)
-<sub>*Business App Platform*</sub>
-
-</div>
-
+*Business App Platform*
 ---
 
 **[[Home|🏠 Home]]**
