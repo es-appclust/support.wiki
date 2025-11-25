@@ -1,7 +1,4 @@
 <div align="center">
-
-<a href="https://www.appclust.com"><img src="https://www.appclust.com/logo.svg" alt="AppClust" width="80"></a>
-
 ### [**AppClust**](https://www.appclust.com)
 <sub>*Business App Platform*</sub>
 
